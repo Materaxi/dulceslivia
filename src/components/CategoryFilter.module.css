@@ -1,0 +1,30 @@
+.wrap {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 8px 18px;
+  border-radius: 50px;
+  border: 2px solid rgba(200, 134, 10, 0.22);
+  background: white;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-mid);
+  white-space: nowrap;
+  transition: border-color 0.22s, color 0.22s, background 0.22s, box-shadow 0.22s;
+}
+
+.pill:hover {
+  border-color: var(--caramel);
+  color: var(--caramel);
+}
+
+.pill.active {
+  background: linear-gradient(135deg, var(--choco-mid), var(--choco-dark));
+  border-color: transparent;
+  color: var(--peach);
+  box-shadow: 0 4px 14px rgba(61, 31, 10, 0.25);
+}

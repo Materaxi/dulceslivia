@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Trufa de Chocolate Negro",
+    "category": "Chocolates",
+    "price": 8.00,
+    "description": "Trufa artesanal de chocolate negro 70% con cobertura de cacao en polvo.",
+    "emoji": "🍫",
+    "badge": "Favorita"
+  },
+  {
+    "id": 2,
+    "name": "Bombón de Maracuyá",
+    "category": "Chocolates",
+    "price": 7.50,
+    "description": "Bombón relleno de crema de maracuyá con chocolate blanco.",
+    "emoji": "🍬",
+    "badge": null
+  },
+  {
+    "id": 3,
+    "name": "Caja de Trufas (12 und)",
+    "category": "Chocolates",
+    "price": 65.00,
+    "description": "Caja surtida de 12 trufas artesanales en diferentes sabores.",
+    "emoji": "🎁",
+    "badge": "Más Pedido"
+  },
+  {
+    "id": 4,
+    "name": "Bombones Surtidos (6 und)",
+    "category": "Chocolates",
+    "price": 35.00,
+    "description": "Seis bombones con rellenos variados: caramelo, frambuesa y café.",
+    "emoji": "🍫",
+    "badge": null
+  },
+  {
+    "id": 5,
+    "name": "Tableta Caramelo Salado",
+    "category": "Chocolates",
+    "price": 18.00,
+    "description": "Tableta artesanal con chocolate con leche y caramelo salado.",
+    "emoji": "🍫",
+    "badge": "Nuevo"
+  },
+  {
+    "id": 6,
+    "name": "Brigadeiros (6 und)",
+    "category": "Chocolates",
+    "price": 14.00,
+    "description": "Brigadeiros brasileños de chocolate con granulado crocante.",
+    "emoji": "🍬",
+    "badge": "Favorita"
+  },
+  {
+    "id": 7,
+    "name": "Torta Red Velvet",
+    "category": "Tortas",
+    "price": 75.00,
+    "description": "Torta red velvet de 3 pisos con frosting de queso crema.",
+    "emoji": "🎂",
+    "badge": "Nuevo"
+  },
+  {
+    "id": 8,
+    "name": "Torta de Chocolate Belga",
+    "category": "Tortas",
+    "price": 80.00,
+    "description": "Torta húmeda de chocolate belga con ganache oscuro y trufas.",
+    "emoji": "🍰",
+    "badge": "Favorita"
+  },
+  {
+    "id": 9,
+    "name": "Torta Tres Leches",
+    "category": "Tortas",
+    "price": 60.00,
+    "description": "Esponjosa torta bañada en tres leches con chantilly.",
+    "emoji": "🎂",
+    "badge": null
+  },
+  {
+    "id": 10,
+    "name": "Cheesecake de Fresas",
+    "category": "Tortas",
+    "price": 65.00,
+    "description": "Cheesecake cremoso con coulis de fresas frescas.",
+    "emoji": "🍰",
+    "badge": null
+  },
+  {
+    "id": 11,
+    "name": "Macarons (6 und)",
+    "category": "Postres",
+    "price": 28.00,
+    "description": "Macarons artesanales: vainilla, chocolate, fresa y lavanda.",
+    "emoji": "🥐",
+    "badge": "Nuevo"
+  },
+  {
+    "id": 12,
+    "name": "Crème Brûlée",
+    "category": "Postres",
+    "price": 18.00,
+    "description": "Clásica crème brûlée con vainilla de Madagascar.",
+    "emoji": "🍮",
+    "badge": null
+  },
+  {
+    "id": 13,
+    "name": "Profiteroles al Chocolate",
+    "category": "Postres",
+    "price": 22.00,
+    "description": "6 profiteroles rellenos de crema pastelera con salsa de chocolate.",
+    "emoji": "🧁",
+    "badge": null
+  },
+  {
+    "id": 14,
+    "name": "Tiramisú Artesanal",
+    "category": "Postres",
+    "price": 30.00,
+    "description": "Tiramisú italiano con café espresso y mascarpone.",
+    "emoji": "☕",
+    "badge": "Favorita"
+  },
+  {
+    "id": 15,
+    "name": "Cupcake Red Velvet",
+    "category": "Cupcakes",
+    "price": 9.00,
+    "description": "Cupcake red velvet con frosting de queso crema.",
+    "emoji": "🧁",
+    "badge": null
+  },
+  {
+    "id": 16,
+    "name": "Cupcake de Chocolate",
+    "category": "Cupcakes",
+    "price": 9.00,
+    "description": "Cupcake de chocolate con ganache y chispas de colores.",
+    "emoji": "🧁",
+    "badge": "Más Pedido"
+  },
+  {
+    "id": 17,
+    "name": "Cupcake de Fresa",
+    "category": "Cupcakes",
+    "price": 9.00,
+    "description": "Cupcake con frosting de fresa natural y decoración floral.",
+    "emoji": "🧁",
+    "badge": "Nuevo"
+  },
+  {
+    "id": 18,
+    "name": "Brownie Triple Chocolate",
+    "category": "Dulces",
+    "price": 7.00,
+    "description": "Brownie fudgy con triple chocolate y nueces caramelizadas.",
+    "emoji": "🍫",
+    "badge": "Más Pedido"
+  },
+  {
+    "id": 19,
+    "name": "Alfajores (3 und)",
+    "category": "Dulces",
+    "price": 12.00,
+    "description": "Alfajores de maicena rellenos de dulce de leche y bañados en chocolate.",
+    "emoji": "🍪",
+    "badge": null
+  },
+  {
+    "id": 20,
+    "name": "Galletas Decoradas (4 und)",
+    "category": "Dulces",
+    "price": 15.00,
+    "description": "Galletas de mantequilla decoradas con royal icing artesanal.",
+    "emoji": "🍪",
+    "badge": "Nuevo"
+  }
+]

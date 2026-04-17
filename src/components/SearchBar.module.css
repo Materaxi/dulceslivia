@@ -1,0 +1,52 @@
+.wrap {
+  flex: 1;
+  min-width: 220px;
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 44px 12px 42px;
+  border: 2px solid rgba(200, 134, 10, 0.22);
+  border-radius: 50px;
+  background: white;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  box-shadow: var(--shadow);
+}
+
+.input:focus {
+  border-color: var(--caramel);
+  box-shadow: 0 0 0 3px rgba(200, 134, 10, 0.14);
+}
+
+/* Remove native search clear button */
+.input::-webkit-search-cancel-button { display: none; }
+
+.clear {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-soft);
+  font-size: 0.85rem;
+  padding: 4px;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.clear:hover { color: var(--choco-mid); }

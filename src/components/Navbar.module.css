@@ -1,0 +1,102 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(253, 245, 236, 0.95);
+  backdrop-filter: blur(14px);
+  border-bottom: 2px solid rgba(200, 134, 10, 0.25);
+  padding: 0 5%;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 20px rgba(92, 51, 23, 0.1);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.logoWrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--caramel);
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 0 14px rgba(200, 134, 10, 0.35);
+}
+
+.logoWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--choco);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.brandSub {
+  font-size: 0.62rem;
+  color: var(--text-soft);
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.cartBtn {
+  position: relative;
+  background: linear-gradient(135deg, var(--choco-mid), var(--choco-dark));
+  border: none;
+  border-radius: 50px;
+  padding: 10px 22px;
+  color: var(--peach);
+  font-weight: 800;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  box-shadow: 0 4px 16px rgba(61, 31, 10, 0.3);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.cartBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(61, 31, 10, 0.4);
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--caramel);
+  color: white;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.4); }
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .navbar { padding: 0 4%; }
+  .brandName { font-size: 1.05rem; }
+  .cartLabel { display: none; }
+}
